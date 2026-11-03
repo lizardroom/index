@@ -23,6 +23,9 @@ Tutorials for commonly used programs in the lab, written for _general use_.
 - [SnpEff](https://github.com/lizardroom/SnpEff/tree/main)
 - [Anole assembly stats graph](https://github.com/lizardroom/code_for_geneva_assembly_graph)
 
+## Program Instructions for when general repo is not available
+- [PSMC](https://github.com/lizardroom/Bradypodion-Pop.Gen/tree/main/psmc)
+
 ## Protocols
 Common protocols used in the lab.
 - [Sanger sequencing](https://github.com/lizardroom/Sanger-sequencing)

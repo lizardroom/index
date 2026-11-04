@@ -22,6 +22,7 @@ Tutorials for commonly used programs in the lab, written for _general use_.
 - [Phylogenetic analyses](https://github.com/lizardroom/Phylogenetics_Tutorial)
 - [SnpEff](https://github.com/lizardroom/SnpEff/tree/main)
 - [Anole assembly stats graph](https://github.com/lizardroom/code_for_geneva_assembly_graph)
+- [Genome annotation](https://github.com/lizardroom/genome-annotation/tree/main)
 
 ## Program Instructions for when general repo is not available
 - [PSMC](https://github.com/lizardroom/Bradypodion-Pop.Gen/tree/main/psmc)

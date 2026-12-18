@@ -15,6 +15,7 @@ The resources that are of use to everyone in the lab.
 - [Amarel Commands](https://github.com/lizardroom/amarel_commands)
 - [Transferring data to amarel using Globus](https://github.com/lizardroom/Globus-Personal-Connect)
 - [Filling out IUCUC forms](https://github.com/lizardroom/IACUC-Adenovirus)
+- [Installing Positron and Codex](https://github.com/genevalab/positron_setup)
 
 ## Program Tutorials (not project repositories!)
 Tutorials for commonly used programs in the lab, written for _general use_.
